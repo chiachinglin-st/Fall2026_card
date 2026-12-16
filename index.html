@@ -3,101 +3,25 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>User Card Project v1.0</title>
+        <title>User Card Project v2.0</title>
         <!-- 1. External Icon Library (Font Awesome) FIRST -->
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
         <!-- 2. Internal stylesheet must be last so it can override external styles -->
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <section class="container">
-            <!-- Card 1 -->
-            <div class="card">
-                <div class="left-info" style="background-color: rgb(249, 151, 4);">
-                    <p id="user-level">Level 14</p>
-                    <img src="https://cdn-icons-png.flaticon.com/512/147/147144.png" alt="male with beard">
-                    <p id="user-point">7,989 points</p>
-                </div>
-                <div class="right-info">
-                    <header>
-                        <h1>John Doe</h1>
-                    </header>
-                    <p id="user-description">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce a volutpat mauris, at molestie lacus. Nam vestibulum sodales odio ut pulvinar.
-                    </p>
-                    <div class="linkedin-link">
-                        <a href="https://www.linkedin.com/" target="_blank">
-                            <i class="fa fa-linkedin-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
+        <div class="dropdown">
+            <select id="sortBy" onchange="sortUsers()">
+                <option value="" selected disabled>Select to sort</option>
+                <option value="level">Level</option>
+                <option value="name">Name</option>
+                <option value="points">Points</option>  
+            </select>
+        </div>
 
-            <!-- Card 2 -->
-            <div class="card">
-                <div class="left-info" style="background-color: cornflowerblue;">
-                    <p id="user-level">Level 18</p>
-                    <img src="https://cdn-icons-png.flaticon.com/512/147/147144.png" alt="male with beard">
-                    <p id="user-point">5,532 points</p>
-                </div>
-                <div class="right-info">
-                    <header>
-                        <h1>Johnny Doe</h1>
-                    </header>
-                    <p id="user-description">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce a volutpat mauris, at molestie lacus. Nam vestibulum sodales odio ut pulvinar.
-                    </p>
-                    <div class="linkedin-link">
-                        <a href="https://www.linkedin.com/" target="_blank">
-                            <i class="fa fa-linkedin-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 3 -->
-            <div class="card">
-                <div class="left-info" >
-                    <p id="user-level">Level 26</p>
-                    <img src="https://cdn-icons-png.flaticon.com/512/147/147144.png" alt="male with beard">
-                    <p id="user-point">3,434 points</p>
-                </div>
-                <div class="right-info">
-                    <header>
-                        <h1>Jack Pap</h1>
-                    </header>
-                    <p id="user-description">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce a volutpat mauris, at molestie lacus. Nam vestibulum sodales odio ut pulvinar.
-                    </p>
-                    <div class="linkedin-link">
-                        <a href="https://www.linkedin.com/" target="_blank">
-                            <i class="fa fa-linkedin-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 4 -->
-            <div class="card">
-                <div class="left-info" style="background-color: rgb(252, 124, 171);">
-                    <p id="user-level">Level 32</p>
-                    <img src="https://cdn-icons-png.flaticon.com/512/147/147144.png" alt="male with beard">
-                    <p id="user-point">9,120 points</p>
-                </div>
-                <div class="right-info">
-                    <header>
-                        <h1>Peach Reap</h1>
-                    </header>
-                    <p id="user-description">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce a volutpat mauris, at molestie lacus. Nam vestibulum sodales odio ut pulvinar.
-                    </p>
-                    <div class="linkedin-link">
-                        <a href="https://www.linkedin.com/" target="_blank">
-                            <i class="fa fa-linkedin-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>    
+        <section class="container" id="card-container">
+            
+        </section>
+        <script src="script.js"></script>    
     </body>
 </html>
